@@ -1,0 +1,143 @@
+{
+  "subject": "07 알렉스트라자 · 갑주 전 얼굴 검수",
+  "date": "2026-12-05",
+  "verdict": "READY_FOR_REVIEW",
+  "human_review": "PENDING",
+  "asset_hashes": {
+    "source_sha256": "87573457ca23956edf5579775acadff40b87f6fa4fa335a45c487a610fb61665",
+    "seethrough_manifest_sha256": "43d85ffe42102db037e8107e1a1d5603092b317411e82576cf04d310a8ab5433",
+    "wan_reference_sha256": "b3b024c54a1e4ff19972fe42f9ef792f59b9cab82dcdb14982406787d75fd6d2",
+    "previous_eyeliner_glb_sha256": "bacd11fd30eca31085861a14d59eb882bfd759646bd1f4bb4e42aecee30dbb39",
+    "previous_lip_cheek_glb_sha256": "3e995a59eca4d5432fbddb6b148a5b0f0f23728f1dec91f65101123e1611eda7",
+    "review_glb_sha256": "37373212028745b324984f7e116470f903e03a022e875ebb657749829426406d",
+    "editable_blend_sha256": "f22237e551c05a3e68595d2a6783fd7d2ddfc057fcd1a8932a940656ca984a4e",
+    "local_checkpoint_sha256": "0391d120b45c1ab6480e813421d29e6d4e812e6f50306fd78e452b1834732a29"
+  },
+  "eyeliner": {
+    "visible_source_trace_scores": {
+      "left": {
+        "visible_ink_iou_before_after": [
+          0.6501,
+          0.8884
+        ],
+        "missing_core_source_pixels_before_after": [
+          120,
+          0
+        ]
+      },
+      "right": {
+        "visible_ink_iou_before_after": [
+          0.6453,
+          0.8613
+        ],
+        "missing_core_source_pixels_before_after": [
+          99,
+          0
+        ]
+      }
+    },
+    "front_projected_motion_checks": {
+      "07 traced upper eye ink": {
+        "blink_wink_and_mouth_combinations": 1375,
+        "flipped_triangle_samples": 0,
+        "lowest_front_area_fraction": 0.08497
+      },
+      "07 traced lower eye ink": {
+        "blink_wink_and_mouth_combinations": 1375,
+        "flipped_triangle_samples": 0,
+        "lowest_front_area_fraction": 0.08497
+      }
+    }
+  },
+  "lip_and_cheeks": {
+    "lip_rgb_error_mean_before_after": [
+      7.572,
+      5.286
+    ],
+    "cheek_local_high_frequency_before_after": {
+      "left": [
+        1.932,
+        0.901
+      ],
+      "right": [
+        2.286,
+        0.729
+      ]
+    },
+    "protected_eyes_and_nose_pixels_exact": true
+  },
+  "brow_and_jaw": {
+    "visible_brow_RGB_error_before_after": {
+      "left": [
+        69.687,
+        19.634
+      ],
+      "right": [
+        43.218,
+        14.235
+      ]
+    },
+    "chin_bottom_error_before_after_source_px": [
+      3.846,
+      0.769
+    ],
+    "jaw_visibility_by_pose": {
+      "-24:10": {
+        "outline_px": 386,
+        "deep_inside_skin_px": 0
+      },
+      "0:10": {
+        "outline_px": 373,
+        "deep_inside_skin_px": 0
+      },
+      "25:10": {
+        "outline_px": 234,
+        "deep_inside_skin_px": 0
+      },
+      "-24:0": {
+        "outline_px": 418,
+        "deep_inside_skin_px": 0
+      },
+      "0:0": {
+        "outline_px": 404,
+        "deep_inside_skin_px": 0
+      },
+      "25:0": {
+        "outline_px": 359,
+        "deep_inside_skin_px": 0
+      },
+      "-24:-10": {
+        "outline_px": 439,
+        "deep_inside_skin_px": 0
+      },
+      "0:-10": {
+        "outline_px": 431,
+        "deep_inside_skin_px": 0
+      },
+      "25:-10": {
+        "outline_px": 422,
+        "deep_inside_skin_px": 0
+      }
+    },
+    "eye_mouth_transition_counts_unchanged": true
+  },
+  "technical_checks": {
+    "workspace_command": "python3 -B scripts/check_workspace.py",
+    "workspace_exit_code": 0,
+    "pose_count": 9,
+    "blender_version": "5.1.1",
+    "native_reopen_exact": true,
+    "byte_identical_glb_replay": true,
+    "generation_calls": 0
+  },
+  "published_source_sha256": {
+    "experiments/avatar-lip-transfer-001/trace_07_eyeliner.py": "3b262263262ab4de5ce743db089e3f689c870452966761e5c8a477355be48910",
+    "experiments/avatar-lip-transfer-001/check_07_eyeliner.py": "61223fe6b3b2ed37e8034eb460c9113b5a06c7856ade0fa62c856a4f3f8dbada",
+    "experiments/avatar-lip-transfer-001/finish_07_visible_face.py": "c8196fce7a8613037327a0ee2114f9f6e3aeed59403ad3ef449a6ae5efd4eff2",
+    "experiments/avatar-lip-transfer-001/check_07_visible_face.py": "9039b6c00e326fa163d5d7f24435ea23bfe84c1f8f9b5c2debeb1e4ef8c5e51c",
+    "experiments/avatar-lip-transfer-001/finish_07_brow_jaw.py": "a8d5bb24aaefac3a447363eef191f0b6b79d98a43071ae162fd4c9e3cbd5dd2a",
+    "experiments/avatar-lip-transfer-001/check_07_brow_jaw.py": "143ee78f086f39ad9f77b7d7caf2a681065c4421c9b17f15251af9fb5295a12f",
+    "experiments/avatar-lip-transfer-001/07-eyeliner-trace.json": "fde97a117152634df83f76f8fde8b186a62daf75957a932d08e1cf76ec4e7c20",
+    "experiments/avatar-lip-transfer-001/07-eye-boundaries.json": "d62757cfc5849e78739319c3848a24eea26ee3d25bcfffc03dc55f3ca2c796f3"
+  }
+}

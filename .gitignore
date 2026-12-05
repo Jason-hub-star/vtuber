@@ -1,0 +1,16 @@
+# Local production inputs and renders
+.env
+.env.*
+_local/
+output/
+*.glb
+*.vrm
+*.blend
+*.blend[0-9]*
+*.psd
+*.mov
+*.mp4
+*.webm
+node_modules/
+__pycache__/
+.DS_Store
